@@ -1,0 +1,121 @@
+{
+  "tests": 17,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "HelloWorld",
+      "tests": 2,
+      "testsuite": [
+        {
+          "name": "EnvironmentWorks",
+          "file": "C:\\lab3\\tests\\tests_hello.cpp",
+          "line": 17
+        },
+        {
+          "name": "PrintsToStdout",
+          "file": "C:\\lab3\\tests\\tests_hello.cpp",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "name": "QuickSortPrimitive",
+      "tests": 4,
+      "testsuite": [
+        {
+          "name": "SortsIntAscending",
+          "file": "C:\\lab3\\tests\\tests_hello.cpp",
+          "line": 28
+        },
+        {
+          "name": "SortsIntDescending",
+          "file": "C:\\lab3\\tests\\tests_hello.cpp",
+          "line": 34
+        },
+        {
+          "name": "SortsDouble",
+          "file": "C:\\lab3\\tests\\tests_hello.cpp",
+          "line": 40
+        },
+        {
+          "name": "SortsChars",
+          "file": "C:\\lab3\\tests\\tests_hello.cpp",
+          "line": 46
+        }
+      ]
+    },
+    {
+      "name": "QuickSortEdgeCases",
+      "tests": 9,
+      "testsuite": [
+        {
+          "name": "EmptyArray",
+          "file": "C:\\lab3\\tests\\tests_hello.cpp",
+          "line": 55
+        },
+        {
+          "name": "SingleElement",
+          "file": "C:\\lab3\\tests\\tests_hello.cpp",
+          "line": 61
+        },
+        {
+          "name": "TwoElementsSorted",
+          "file": "C:\\lab3\\tests\\tests_hello.cpp",
+          "line": 67
+        },
+        {
+          "name": "TwoElementsReversed",
+          "file": "C:\\lab3\\tests\\tests_hello.cpp",
+          "line": 73
+        },
+        {
+          "name": "AlreadySorted",
+          "file": "C:\\lab3\\tests\\tests_hello.cpp",
+          "line": 79
+        },
+        {
+          "name": "ReverseSorted",
+          "file": "C:\\lab3\\tests\\tests_hello.cpp",
+          "line": 85
+        },
+        {
+          "name": "AllIdentical",
+          "file": "C:\\lab3\\tests\\tests_hello.cpp",
+          "line": 91
+        },
+        {
+          "name": "ManyDuplicates",
+          "file": "C:\\lab3\\tests\\tests_hello.cpp",
+          "line": 97
+        },
+        {
+          "name": "SizeEqualsThreshold",
+          "file": "C:\\lab3\\tests\\tests_hello.cpp",
+          "line": 103
+        }
+      ]
+    },
+    {
+      "name": "QuickSortNonTrivial",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "SortsStrings",
+          "file": "C:\\lab3\\tests\\tests_hello.cpp",
+          "line": 112
+        }
+      ]
+    },
+    {
+      "name": "QuickSortCustomContainer",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "SortsDynamicArray",
+          "file": "C:\\lab3\\tests\\tests_hello.cpp",
+          "line": 122
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+# ninja log v7
+3	39	8174790734450376	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-mkdir	1fe5f6bd4ab38b61
+3	39	8174790734450376	C:/lab3/out/build/x64-Release/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-mkdir	1fe5f6bd4ab38b61
+39	1776	8174790751819292	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-download	f3efd604d0743ac1
+39	1776	8174790751819292	C:/lab3/out/build/x64-Release/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-download	f3efd604d0743ac1
+1776	1811	8174790752170510	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-update	7adfb3075f86fe3b
+1776	1811	8174790752170510	C:/lab3/out/build/x64-Release/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-update	7adfb3075f86fe3b
+1811	1845	8174790752511694	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-patch	8a54cabd790b7601
+1811	1845	8174790752511694	C:/lab3/out/build/x64-Release/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-patch	8a54cabd790b7601
+1845	1879	8174790752852879	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-configure	3dd2f8e9e28663de
+1845	1879	8174790752852879	C:/lab3/out/build/x64-Release/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-configure	3dd2f8e9e28663de
+1879	1912	8174790753184022	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-build	bfe03ae1cd22003f
+1879	1912	8174790753184022	C:/lab3/out/build/x64-Release/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-build	bfe03ae1cd22003f
+1913	1946	8174790753528954	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-install	8c6f356930b3e40f
+1913	1946	8174790753528954	C:/lab3/out/build/x64-Release/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-install	8c6f356930b3e40f
+1946	1980	8174790753860077	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-test	7c3483d62f5c4ee9
+1946	1980	8174790753860077	C:/lab3/out/build/x64-Release/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-test	7c3483d62f5c4ee9
+1980	2027	8174790754331710	CMakeFiles/googletest-populate-complete	6c5547946426fd6a
+1980	2027	8174790754331710	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-done	6c5547946426fd6a
+1980	2027	8174790754331710	C:/lab3/out/build/x64-Release/_deps/googletest-subbuild/CMakeFiles/googletest-populate-complete	6c5547946426fd6a
+1980	2027	8174790754331710	C:/lab3/out/build/x64-Release/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-done	6c5547946426fd6a
